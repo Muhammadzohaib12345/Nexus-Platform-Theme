@@ -74,7 +74,7 @@ export default function DocumentChamber() {
       const ctx = canvas.getContext('2d');
       if (ctx) {
         ctx.font = 'italic 24px Georgia';
-        ctx.fillStyle = '#6366f1';
+        ctx.fillStyle = '#00e5ff';
         ctx.fillText('Signed ✓', 20, 40);
       }
       canvas.toBlob(async (blob) => {
@@ -188,8 +188,8 @@ export default function DocumentChamber() {
                     borderRadius: 'var(--radius-full)',
                     fontSize: '0.75rem',
                     fontWeight: 500,
-                    backgroundColor: doc.status === 'signed' ? 'rgba(16, 185, 129, 0.1)' : 'rgba(245, 158, 11, 0.1)',
-                    color: doc.status === 'signed' ? 'var(--success)' : '#f59e0b',
+                    backgroundColor: doc.status === 'signed' ? 'rgba(0, 255, 157, 0.1)' : 'rgba(245, 158, 11, 0.12)',
+                    color: doc.status === 'signed' ? 'var(--success)' : 'var(--warning)',
                     display: 'flex',
                     alignItems: 'center',
                     gap: '0.25rem'

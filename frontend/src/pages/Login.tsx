@@ -43,7 +43,7 @@ export default function Login() {
     <div className="flex items-center justify-center" style={{
       minHeight: '100vh',
       padding: '1rem',
-      background: 'radial-gradient(ellipse at 20% 50%, rgba(99, 102, 241, 0.15) 0%, transparent 50%), radial-gradient(ellipse at 80% 50%, rgba(168, 85, 247, 0.1) 0%, transparent 50%), radial-gradient(circle at center, #1e293b 0%, #0f172a 100%)'
+      background: 'radial-gradient(ellipse at 20% 50%, rgba(0, 229, 255, 0.12) 0%, transparent 50%), radial-gradient(ellipse at 80% 50%, rgba(157, 78, 221, 0.08) 0%, transparent 50%), radial-gradient(circle at center, var(--surface) 0%, var(--background) 100%)'
     }}>
       <div className="card glass animate-fade-in" style={{ width: '100%', maxWidth: '420px' }}>
         <div style={{ textAlign: 'center', marginBottom: '2rem' }}>
@@ -51,14 +51,14 @@ export default function Login() {
             width: '56px',
             height: '56px',
             borderRadius: '16px',
-            background: 'linear-gradient(135deg, var(--primary), #a855f7)',
+            background: 'linear-gradient(135deg, var(--primary), var(--secondary))',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             margin: '0 auto 1rem',
             fontSize: '1.5rem',
             fontWeight: 'bold',
-            boxShadow: '0 8px 32px rgba(99, 102, 241, 0.3)'
+            boxShadow: '0 8px 32px rgba(0, 229, 255, 0.25), 0 0 15px rgba(157, 78, 221, 0.2)'
           }}>N</div>
           <h1 style={{ fontSize: '1.75rem', fontWeight: 'bold', color: 'var(--primary)', marginBottom: '0.5rem' }}>
             NEXUS

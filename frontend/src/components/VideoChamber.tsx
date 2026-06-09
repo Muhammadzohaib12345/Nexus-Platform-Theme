@@ -323,7 +323,7 @@ export default function VideoChamber() {
         {/* Local Feed & Sidebar */}
         <div style={{ flex: '1 1 250px', display: 'flex', flexDirection: 'column', gap: '1rem' }}>
           {/* Local Video */}
-          <div style={{ height: '200px', background: '#1e293b', borderRadius: 'var(--radius-lg)', position: 'relative', overflow: 'hidden' }}>
+          <div style={{ height: '200px', background: 'var(--surface-hover)', borderRadius: 'var(--radius-lg)', position: 'relative', overflow: 'hidden' }}>
             <video
               ref={localVideoRef}
               autoPlay
@@ -339,7 +339,7 @@ export default function VideoChamber() {
           {/* Room details */}
           <div className="card" style={{ flex: 1, padding: '1rem' }}>
             <h4 style={{ marginBottom: '0.5rem', fontSize: '0.9rem', color: 'var(--text-muted)' }}>Room Info</h4>
-            <p style={{ fontFamily: 'monospace', wordBreak: 'break-all', fontSize: '0.8rem', background: 'rgba(255,255,255,0.05)', padding: '0.5rem', borderRadius: 'var(--radius-sm)' }}>
+            <p style={{ fontFamily: 'monospace', wordBreak: 'break-all', fontSize: '0.8rem', background: 'rgba(0, 229, 255, 0.05)', padding: '0.5rem', borderRadius: 'var(--radius-sm)' }}>
               Room ID: {activeRoom}
             </p>
             <div style={{ display: 'flex', gap: '0.5rem', marginTop: '1rem', fontSize: '0.85rem' }}>

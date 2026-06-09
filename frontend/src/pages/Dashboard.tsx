@@ -70,7 +70,7 @@ export default function Dashboard() {
               width: '36px',
               height: '36px',
               borderRadius: '10px',
-              background: 'linear-gradient(135deg, var(--primary), #a855f7)',
+              background: 'linear-gradient(135deg, var(--primary), var(--secondary))',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -116,7 +116,7 @@ export default function Dashboard() {
               width: '36px',
               height: '36px',
               borderRadius: '50%',
-              background: 'linear-gradient(135deg, var(--primary), #a855f7)',
+              background: 'linear-gradient(135deg, var(--primary), var(--secondary))',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -177,19 +177,19 @@ export default function Dashboard() {
                       <h3 style={{ color: 'var(--text-muted)', marginBottom: '0.5rem', fontSize: '0.875rem', fontWeight: 400 }}>Upcoming Meetings</h3>
                       <p style={{ fontSize: '2rem', fontWeight: 'bold' }}>{stats.meetings}</p>
                     </div>
-                    <div style={{ padding: '0.5rem', background: 'rgba(99, 102, 241, 0.1)', borderRadius: 'var(--radius-md)' }}>
+                    <div style={{ padding: '0.5rem', background: 'rgba(0, 229, 255, 0.1)', borderRadius: 'var(--radius-md)' }}>
                       <Calendar size={20} style={{ color: 'var(--primary)' }} />
                     </div>
                   </div>
                 </div>
-                <div className="card" style={{ borderLeft: '4px solid #a855f7' }}>
+                <div className="card" style={{ borderLeft: '4px solid var(--secondary)' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
                     <div>
                       <h3 style={{ color: 'var(--text-muted)', marginBottom: '0.5rem', fontSize: '0.875rem', fontWeight: 400 }}>Documents</h3>
                       <p style={{ fontSize: '2rem', fontWeight: 'bold' }}>{stats.documents}</p>
                     </div>
-                    <div style={{ padding: '0.5rem', background: 'rgba(168, 85, 247, 0.1)', borderRadius: 'var(--radius-md)' }}>
-                      <FileText size={20} style={{ color: '#a855f7' }} />
+                    <div style={{ padding: '0.5rem', background: 'rgba(157, 78, 221, 0.1)', borderRadius: 'var(--radius-md)' }}>
+                      <FileText size={20} style={{ color: 'var(--secondary)' }} />
                     </div>
                   </div>
                 </div>
@@ -199,19 +199,19 @@ export default function Dashboard() {
                       <h3 style={{ color: 'var(--text-muted)', marginBottom: '0.5rem', fontSize: '0.875rem', fontWeight: 400 }}>Total Transactions</h3>
                       <p style={{ fontSize: '2rem', fontWeight: 'bold' }}>{stats.transactions}</p>
                     </div>
-                    <div style={{ padding: '0.5rem', background: 'rgba(16, 185, 129, 0.1)', borderRadius: 'var(--radius-md)' }}>
+                    <div style={{ padding: '0.5rem', background: 'rgba(0, 255, 157, 0.1)', borderRadius: 'var(--radius-md)' }}>
                       <TrendingUp size={20} style={{ color: 'var(--success)' }} />
                     </div>
                   </div>
                 </div>
-                <div className="card" style={{ borderLeft: '4px solid var(--secondary)' }}>
+                <div className="card" style={{ borderLeft: '4px solid var(--tertiary)' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
                     <div>
                       <h3 style={{ color: 'var(--text-muted)', marginBottom: '0.5rem', fontSize: '0.875rem', fontWeight: 400 }}>Your Role</h3>
                       <p style={{ fontSize: '1.5rem', fontWeight: 'bold', textTransform: 'capitalize' }}>{user?.role}</p>
                     </div>
-                    <div style={{ padding: '0.5rem', background: 'rgba(236, 72, 153, 0.1)', borderRadius: 'var(--radius-md)' }}>
-                      <Users size={20} style={{ color: 'var(--secondary)' }} />
+                    <div style={{ padding: '0.5rem', background: 'rgba(255, 42, 133, 0.1)', borderRadius: 'var(--radius-md)' }}>
+                      <Users size={20} style={{ color: 'var(--tertiary)' }} />
                     </div>
                   </div>
                 </div>

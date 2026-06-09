@@ -60,15 +60,15 @@ function StripeCheckoutForm({
 
   return (
     <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-      <div style={{ padding: '1rem', background: 'rgba(255,255,255,0.05)', borderRadius: 'var(--radius-md)', border: '1px solid rgba(255,255,255,0.1)' }}>
+      <div style={{ padding: '1rem', background: 'rgba(0, 229, 255, 0.04)', borderRadius: 'var(--radius-md)', border: '1px solid rgba(0, 229, 255, 0.12)' }}>
         <CardElement options={{
           style: {
             base: {
               fontSize: '16px',
               color: '#ffffff',
-              '::placeholder': { color: '#a0aec0' },
+              '::placeholder': { color: '#7384a6' },
             },
-            invalid: { color: '#ef4444' },
+            invalid: { color: '#ff3b69' },
           }
         }} />
       </div>
@@ -204,9 +204,9 @@ export default function PaymentSection() {
     <div className="flex gap-4" style={{ flexWrap: 'wrap' }}>
       <div className="flex flex-col gap-4" style={{ flex: '1 1 350px' }}>
         {/* Balance Card */}
-        <div className="card" style={{ background: 'linear-gradient(135deg, var(--primary) 0%, #a855f7 50%, #ec4899 100%)', color: 'white', border: 'none', position: 'relative', overflow: 'hidden' }}>
-          <div style={{ position: 'absolute', top: '-20px', right: '-20px', width: '120px', height: '120px', borderRadius: '50%', background: 'rgba(255,255,255,0.1)' }} />
-          <div style={{ position: 'absolute', bottom: '-30px', left: '-30px', width: '100px', height: '100px', borderRadius: '50%', background: 'rgba(255,255,255,0.05)' }} />
+        <div className="card" style={{ background: 'linear-gradient(135deg, var(--primary) 0%, var(--secondary) 50%, var(--tertiary) 100%)', color: 'white', border: 'none', position: 'relative', overflow: 'hidden' }}>
+          <div style={{ position: 'absolute', top: '-20px', right: '-20px', width: '120px', height: '120px', borderRadius: '50%', background: 'rgba(255,255,255,0.08)' }} />
+          <div style={{ position: 'absolute', bottom: '-30px', left: '-30px', width: '100px', height: '100px', borderRadius: '50%', background: 'rgba(255,255,255,0.04)' }} />
           <div style={{ position: 'relative', zIndex: 1 }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '2rem' }}>
               <h3 style={{ fontSize: '1rem', fontWeight: 500, opacity: 0.9 }}>Available Balance</h3>
@@ -250,7 +250,7 @@ export default function PaymentSection() {
                 <CreditCard size={18} style={{ color: 'var(--primary)' }} /> Payment Details
               </h3>
               
-              <div style={{ background: 'rgba(255,255,255,0.02)', padding: '0.75rem', borderRadius: 'var(--radius-sm)', marginBottom: '1rem', fontSize: '0.9rem' }}>
+              <div style={{ background: 'rgba(0, 229, 255, 0.03)', padding: '0.75rem', borderRadius: 'var(--radius-sm)', marginBottom: '1rem', fontSize: '0.9rem' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.25rem' }}>
                   <span style={{ color: 'var(--text-muted)' }}>Amount:</span>
                   <span style={{ fontWeight: 'bold', color: 'white' }}>${parseFloat(amount).toLocaleString()}</span>
@@ -364,8 +364,8 @@ export default function PaymentSection() {
                   <div style={{
                     padding: '0.5rem',
                     borderRadius: '50%',
-                    background: t.type === 'deposit' ? 'rgba(16, 185, 129, 0.1)' : 'rgba(245, 158, 11, 0.1)',
-                    color: t.type === 'deposit' ? 'var(--success)' : '#f59e0b'
+                    background: t.type === 'deposit' ? 'rgba(0, 255, 157, 0.1)' : 'rgba(245, 158, 11, 0.12)',
+                    color: t.type === 'deposit' ? 'var(--success)' : 'var(--warning)'
                   }}>
                     {t.type === 'deposit' ? <ArrowDownLeft size={20} /> : <ArrowUpRight size={20} />}
                   </div>

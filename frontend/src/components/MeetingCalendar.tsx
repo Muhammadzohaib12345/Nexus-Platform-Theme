@@ -110,7 +110,7 @@ export default function MeetingCalendar() {
                 {upcoming.map(meeting => (
                   <div key={meeting._id} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '1rem', background: 'var(--surface-hover)', borderRadius: 'var(--radius-md)' }}>
                     <div style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
-                      <div style={{ padding: '0.75rem', background: 'rgba(99, 102, 241, 0.1)', borderRadius: 'var(--radius-md)', color: 'var(--primary)' }}>
+                      <div style={{ padding: '0.75rem', background: 'rgba(0, 229, 255, 0.1)', borderRadius: 'var(--radius-md)', color: 'var(--primary)' }}>
                         <CalendarIcon size={24} />
                       </div>
                       <div>
@@ -172,7 +172,7 @@ export default function MeetingCalendar() {
           </div>
           <div style={{ background: 'var(--surface-hover)', borderRadius: 'var(--radius-md)', padding: '1rem' }}>
             <p style={{ color: 'var(--text-muted)', fontSize: '0.8rem' }}>Pending</p>
-            <p style={{ fontSize: '1.5rem', fontWeight: 'bold', color: '#f59e0b' }}>{meetings.filter(m => m.status === 'pending').length}</p>
+             <p style={{ fontSize: '1.5rem', fontWeight: 'bold', color: 'var(--warning)' }}>{meetings.filter(m => m.status === 'pending').length}</p>
           </div>
           <div style={{ background: 'var(--surface-hover)', borderRadius: 'var(--radius-md)', padding: '1rem' }}>
             <p style={{ color: 'var(--text-muted)', fontSize: '0.8rem' }}>Accepted</p>
@@ -187,7 +187,7 @@ export default function MeetingCalendar() {
             <h2 style={{ marginBottom: '1.5rem' }}>Schedule New Meeting</h2>
 
             {error && (
-              <div style={{ background: 'rgba(239, 68, 68, 0.1)', border: '1px solid rgba(239, 68, 68, 0.3)', borderRadius: 'var(--radius-md)', padding: '0.75rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--danger)', fontSize: '0.85rem' }}>
+              <div style={{ background: 'rgba(255, 51, 102, 0.1)', border: '1px solid rgba(255, 51, 102, 0.25)', borderRadius: 'var(--radius-md)', padding: '0.75rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--danger)', fontSize: '0.85rem' }}>
                 <AlertCircle size={16} /> {error}
               </div>
             )}
